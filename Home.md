@@ -13,11 +13,11 @@ Postprocessing in LÖVE made easy as π.
 
 ### Available effects:
 
- * `boxblur`: Box shaped blur shader with support for different horizontal and vertical blur size
+ * `boxblur`: Very fast, but low(ish) quality blur shader
  * `colorgradesimple`: Simple linear color grading of the red, green and blue channel
  * `desaturate`: Desaturation effect with optional tinting
  * `filmgrain`: Film grain/noise overlay
- * `gaussianblur`: Fast(ish) Gaussian blur shader
+ * `gaussianblur`: Fast(ish), high quality Gaussian blur shader
  * `posterize`: Quantization of color bands
  * `separate_chroma`: Separates red, green and blue colors
  * `vignette`: Hipsters essentials
