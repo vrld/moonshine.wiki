@@ -6,11 +6,11 @@ Chains two effects. `other` will be applied after the first effect.
 
 ## Parameters
 
-* [Effect][Effect-type] `other`: Effect to apply after the first one.
+* [Effect](Effect-type) `other`: Effect to apply after the first one.
 
 ## Returns
 
-* [Effect][Effect-type]: the chained effect
+* [Effect](Effect-type): the chained effect
 
 ## Examples
 
