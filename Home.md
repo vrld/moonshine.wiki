@@ -9,8 +9,8 @@ Postprocessing in LÖVE made easy as π.
  * [`shine.<effect>()`](Creating-effects): Creating effects
  * [`Effect`](Effect-type): Effect type
   * [`effect.<param> = <value>`](Setting-parameters): Setting parameters
-  * [`effect(<function>)`](Effect-draw) and [`effect:draw(<function>)`](Effect-draw): Applying effects
-  * [`effect:chain(<other>)`](Effect-chain): Chaining effects
+  * [`effect(<function>)`](Effect:draw) and [`effect:draw(<function>)`](Effect:draw): Applying effects
+  * [`effect:chain(<other>)`](Effect:chain): Chaining effects
 
 ### Available effects:
 
