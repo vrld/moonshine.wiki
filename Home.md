@@ -7,7 +7,7 @@ Postprocessing in LÖVE made easy as π.
 ### Core module:
 
  * [`shine.<effect>()`](Creating-effects): Creating effects
- * [`Effect`](Effect): Effect type
+ * [`Effect`](Effect-type): Effect type
   * [`effect.<param> = <value>`](Setting-parameters): Setting parameters
   * [`effect(<function>)`](Effect-draw) and [`effect:draw(<function>)`](Effect-draw): Applying effects
   * [`effect:chain(<other>)`](Effect-chain): Chaining effects
