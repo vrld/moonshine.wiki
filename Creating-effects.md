@@ -1,5 +1,3 @@
-# Creating effects
-
 ## Synopsis
 
 `effect = shine.name(params)`
