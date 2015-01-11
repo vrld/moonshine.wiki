@@ -6,12 +6,12 @@ Loads and initializes effect `name`.
 
 ## Parameters
 
-* string `name`: Name of the effect
+* string `name`: Name of the effect (see [list of effects](List-of-Effects))
 * table `params`: Initial parameters for the effect (optional)
 
 ## Returns
 
-* Effekt `effect`
+* Effect `effect`
 
 ## Examples
 
