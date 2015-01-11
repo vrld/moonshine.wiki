@@ -13,4 +13,4 @@ Fast(ish), high quality blur effect.
 
 ## Warning
 
-Each time you set `sigma`, *shine* will compile a new shader. So do it once and leave it be.
+Each time you set `sigma`, **shine** will compile a new shader. So do it once and leave it be.
