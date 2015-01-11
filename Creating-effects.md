@@ -1,28 +1,23 @@
-Object used for drawing sweet post-processing effects
+## Synopsis
 
-## Constructor
+`effect = shine.name(params)`
 
-* [`shine.<effect>`](Creating-effects)
+Loads and initializes effect `name`.
 
-## Functions
+## Parameters
 
-* [`effect.<param> = <value>`](Setting-parameters): Setting parameters
-* [`effect(<function>)`](Effect:draw) and [`effect:draw(<function>)`](Effect:draw): Applying effects
-* [`effect:chain(<other>)`](Effect:chain): Chaining effects
+* table `params`: Initial parameters for the effect (optional)
+
+## Returns
+
+* Effekt `effect`
 
 ## Examples
 
 ```lua
-local shine = require 'shine'
+blur = shine.boxblur()
+```
 
-function love.load()
-    blur = shine.gaussianblur{sigma=2}
-    img = love.graphics.newImage("haddaway.jpg")
-end
-
-function love.draw()
-    blur(function()
-        love.graphics.draw(img, 0,0)
-    end)
-end
+```lua
+grading = shine.colorgradesimple{grade = {1.2, 1.1, 0.7}}
 ```
