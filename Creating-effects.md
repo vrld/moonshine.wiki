@@ -1,11 +1,12 @@
 ## Synopsis
 
-`effect = shine.name(params)`
+`effect = shine.<name>(params)`
 
 Loads and initializes effect `name`.
 
 ## Parameters
 
+* string `name`: Name of the effect
 * table `params`: Initial parameters for the effect (optional)
 
 ## Returns
