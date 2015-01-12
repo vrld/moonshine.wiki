@@ -17,7 +17,9 @@ Effectively combined with [desaturate](desaturate) and [filmgrain](filmgrain) to
 
 ## Note
 
-Only works reliably if you actively draw a background. This means that this will not work as expected:
+Only works reliably if you **actively draw** a background.
+
+For example, this will not work as expected:
 ```lua
 function love.load()
     love.graphics.setBackgroundColor(217,36,105)
@@ -30,8 +32,7 @@ function love.draw()
     end)
 end
 ``` 
-
-However, this will:
+Actively drawing the pink background fixes the issue:
 ```lua
 function love.draw()
     vignette(function()
