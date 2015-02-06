@@ -23,6 +23,7 @@ Each file in this repository corresponds to an effect:
  * [`gaussianblur`](gaussianblur): Fast(ish), high quality Gaussian blur shader
  * [`posterize`](posterize): Quantization of color bands
  * [`separate_chroma`](separate_chroma): Separates red, green and blue colors
+ * [`sketch`](sketch): Sketched drawing style
  * [`vignette`](vignette): Hipsters essentials
 
 ### Creating your own effects
