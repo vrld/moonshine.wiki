@@ -27,7 +27,7 @@ Each file in this repository corresponds to an effect:
 
 ### Creating your own effects
 
-[Howto](Creating-Effects) (tbd)
+[Howto](Creating-own-effects) (tbd)
 
 ### For contributors
 
